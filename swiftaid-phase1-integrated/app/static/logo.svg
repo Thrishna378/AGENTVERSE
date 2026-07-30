@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="SwiftAid logo">
+  <path d="M24 4 L41 12 V24 C41 34.5 33.6 42.7 24 45 C14.4 42.7 7 34.5 7 24 V12 Z" fill="url(#swiftaid-g)"/>
+  <path d="M24 15 V33 M15 24 H33" stroke="white" stroke-width="4.4" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="swiftaid-g" x1="7" y1="4" x2="41" y2="45" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+</svg>
